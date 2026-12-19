@@ -1,6 +1,6 @@
 // Plays the recordings of Agni onto one canvas: drive forwards and back, turn around, or loop a close-up.
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
-const tall = matchMedia('(max-aspect-ratio: 1/1)');
+const tall = matchMedia('(max-width: 56rem), (max-aspect-ratio: 1/1)');
 const TURN = 48;
 
 export function start(root) {

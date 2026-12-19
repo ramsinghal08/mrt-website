@@ -7,5 +7,16 @@ const links = [['/rovers', 'Rovers'], ['/results', 'Results'], ['/team', 'Team']
 ---
 <nav class="nav wrap" aria-label="Main">
   <a href={to('/')} aria-label="Mars Rover Team, home"><Image src={logo} alt="" width={184} /></a>
-  <ul>{links.map(([href, name]) => <li><a href={to(href)} aria-current={here === to(href) ? 'page' : undefined}>{name}</a></li>)}</ul>
+  <button type="button" class="bars" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" /><path d="M5 5l14 14M19 5 5 19" /></svg></button>
+  <ul id="menu">{links.map(([href, name]) => <li><a href={to(href)} aria-current={here === to(href) ? 'page' : undefined}>{name}</a></li>)}</ul>
 </nav>
+<script>
+  const nav = document.querySelector('.nav') as HTMLElement;
+  const bars = nav.querySelector('.bars') as HTMLButtonElement;
+  const set = (open: boolean) => { nav.toggleAttribute('data-open', open); bars.setAttribute('aria-expanded', String(open)); };
+  nav.dataset.menu = '';
+  bars.addEventListener('click', () => set(!nav.hasAttribute('data-open')));
+  nav.addEventListener('keydown', (e) => { if (e.key === 'Escape' && nav.hasAttribute('data-open')) { set(false); bars.focus(); } });
+  nav.addEventListener('focusout', (e) => { if (e.relatedTarget && !nav.contains(e.relatedTarget as Node)) set(false); });
+  document.addEventListener('pointerdown', (e) => { if (!nav.contains(e.target as Node)) set(false); });
+</script>
