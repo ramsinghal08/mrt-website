@@ -1,0 +1,6 @@
+---
+import { Image } from 'astro:assets';
+import sponsors from '../data/sponsors.json';
+const files = import.meta.glob('../assets/sponsors/*.png', { eager: true, import: 'default' });
+---
+<ul class="logos">{sponsors.map((s) => <li><a href={s.url}><Image src={files[`../assets/sponsors/${s.logo}`]} alt={s.name} height={s.name === 'IIT Bombay' ? 220 : 120} /></a></li>)}</ul>

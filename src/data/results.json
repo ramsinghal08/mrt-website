@@ -1,0 +1,8 @@
+[
+  { "event": "European Rover Challenge", "year": 2025, "head": "2nd of 22 teams", "text": "We finished second in the remote competition with 409 points, 18 behind Sapienza Technology Team from Rome.", "remote": true, "source": "https://github.com/husarion/erc2025#results", "home": true },
+  { "event": "International Rover Challenge", "year": 2025, "head": "Biosciences award", "text": "An award for excellence in biosciences, the mission that tests soil for signs of life." },
+  { "event": "University Rover Challenge", "year": 2024, "head": "9th in science", "text": "Against 38 finalists in Utah, our science mission scored 80 out of 100, the ninth best. We were 22nd overall.", "source": "https://urc.marssociety.org/home/about-urc/urc2024-scores" },
+  { "event": "University Rover Challenge", "year": 2023, "head": "Best Indian team", "text": "Five Indian teams reached the final in Utah and we placed highest, 19th of 37. Our science mission scored 93 out of 100, sixth in the world.", "source": "https://urc.marssociety.org/home/about-urc/urc2023-scores", "home": true },
+  { "event": "European Rover Challenge", "year": 2022, "head": "Best in navigation", "text": "The trophy for best navigation in the remote competition, held with Kielce University of Technology in Poland.", "remote": true, "home": true },
+  { "event": "Indian Rover Design Challenge", "year": 2020, "head": "4th", "text": "Fourth in the design contest run by Mars Society South Asia, with 764.5 points." }
+]

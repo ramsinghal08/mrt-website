@@ -1,0 +1,20 @@
+---
+import { Picture } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Lead from '../components/Lead.astro';
+import lead from '../assets/photos/field/img_3234.jpg';
+import results from '../data/results.json';
+import urc from '../assets/photos/rovers/urc-2.jpg';
+import utah from '../assets/photos/field/20240601_114813.jpg';
+import trophy from '../assets/photos/rovers/erc-trophy.jpg';
+const pics = { 2024: [utah, 'A team member kneeling beside the rover in a pale desert'], 2022: [trophy, 'A blue trophy with an astronaut figure on a wooden base engraved Best Team in Navigation'] };
+---
+<Base inner title="Results, Mars Rover Team, IIT Bombay" description="Competition results of the IIT Bombay Mars Rover Team, with links to the organisers' score tables.">
+  <Lead photo={lead} title="Results" focus="50% 60%" phone="58% 50%" alt="The rover driving alone across a wide desert plain"><p>Rover contests set missions such as collecting soil, repairing equipment and driving without a pilot. These are our best finishes.</p></Lead>
+  <main id="main">
+    <ol class="record wrap">
+      {results.map((r) => <li><p class="when">{r.event} <span>{r.year}</span></p><div><h2>{r.head}</h2><p>{r.text}</p>{r.source && <a class="more" href={r.source}>Official scores</a>}</div>{pics[r.year] && <Picture src={pics[r.year][0]} formats={['webp']} widths={[470, 900]} sizes="(min-width: 56rem) 24vw, 92vw" quality={60} alt={pics[r.year][1]} />}</li>)}
+    </ol>
+    <figure class="band"><Picture src={urc} formats={['webp']} widths={[900, 1440, 2000]} sizes="100vw" quality={52} alt="The rover's gripper opening a drawer on a white panel labelled Rover Challenge Series" /><figcaption>Equipment servicing at the University Rover Challenge</figcaption></figure>
+  </main>
+</Base>

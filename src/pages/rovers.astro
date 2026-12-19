@@ -1,0 +1,30 @@
+---
+import { Picture } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Lead from '../components/Lead.astro';
+import lead from '../assets/photos/rovers/tezant-1.jpg';
+import Agni from '../components/Agni.astro';
+import rovers from '../data/rovers.json';
+import tezant from '../assets/photos/rovers/tezant-2.jpg';
+import tezantHill from '../assets/photos/rovers/tezant-4.jpg';
+import recent from '../assets/photos/field/dscn9747.jpg';
+const files = import.meta.glob('../assets/photos/rovers/*.jpg', { eager: true, import: 'default' });
+---
+<Base inner title="Rovers, Mars Rover Team, IIT Bombay" description="Agni and the rovers IIT Bombay's Mars Rover Team built before it.">
+  <Lead photo={lead} title="Rovers" at="high" focus="50% 0%" phone="44% 50%" alt="Tezant standing on red gravel with its arm raised, lit by a low sun"><p>A new rover every year or two since 2015. This is Tezant, from 2022-23.</p></Lead>
+  <main id="main">
+    <Agni />
+    <section class="tezant">
+      <Picture src={tezant} formats={['webp']} widths={[900, 1440, 2000]} sizes="100vw" quality={52} alt="Tezant among dark rocks at sunset, with a banded cliff behind it" />
+      <div class="wrap"><h2>Tezant</h2><p>Six wheels, and an arm cut from aluminium plate.</p></div>
+    </section>
+    <div class="duo">
+      <figure><Picture src={tezantHill} formats={['webp']} widths={[700, 1200, 1800]} sizes="(min-width: 56rem) 60vw, 100vw" quality={52} alt="Tezant climbing a steep red slope" /><figcaption>Tezant on a slope</figcaption></figure>
+      <figure><Picture src={recent} formats={['webp']} widths={[700, 1200]} sizes="(min-width: 56rem) 40vw, 100vw" quality={52} alt="A six-wheeled rover with orange and blue wheels pressing switches on a grey panel" /><figcaption>Our most recent six-wheeled rover, at a switch panel</figcaption></figure>
+    </div>
+    <section class="older wrap">
+      <h2>Earlier rovers</h2>
+      <ul>{rovers.map((r) => <li><Picture src={files[`../assets/photos/rovers/${r.photo}`]} formats={['webp']} widths={[470]} sizes="(min-width: 56rem) 30vw, 92vw" quality={78} alt={r.alt} /><h3>{r.name}</h3><p>{r.years}</p></li>)}</ul>
+    </section>
+  </main>
+</Base>

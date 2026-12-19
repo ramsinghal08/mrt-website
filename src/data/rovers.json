@@ -1,0 +1,7 @@
+[
+  { "name": "Yash", "years": "2020-21", "photo": "yash.jpg", "alt": "A grey rover with metal wheels, blue hubs and a flat antenna on a mast, climbing a bank of earth under trees" },
+  { "name": "Agruni", "years": "2019-20", "photo": "agruni.jpg", "alt": "Four team members standing behind a small four-wheeled rover in a red rocky desert" },
+  { "name": "Hemant", "years": "2018", "photo": "hemant.jpg", "alt": "A white rover with four fat grey tyres and a raised arm on leaf-covered ground" },
+  { "name": "The second rover", "years": "2016", "photo": "rover-2016.jpg", "alt": "An open-framed rover with round balloon tyres crossing rocks in a wood" },
+  { "name": "The first rover", "years": "2015", "photo": "rover-2015-astronaut.jpg", "alt": "A small rover on pale ground in front of a person in a spacesuit costume" }
+]

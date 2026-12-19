@@ -1,0 +1,48 @@
+---
+import { to } from '../lib/to.js';
+import { Picture } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Nav from '../components/Nav.astro';
+import Agni from '../components/Agni.astro';
+import Logos from '../components/Logos.astro';
+import results from '../data/results.json';
+import hero from '../assets/photos/field/dscn9742.jpg';
+import utah from '../assets/photos/field/20240601_114813.jpg';
+import team from '../assets/photos/field/img_3220.jpg';
+---
+<Base title="Mars Rover Team, IIT Bombay" description="A student team at IIT Bombay that designs, builds and drives Mars rovers.">
+  <header class="hero">
+    <div class="shot">
+      <Picture src={hero} formats={['webp']} widths={[900, 1440, 2000]} sizes="max(100vw, 134svh)" quality={52} alt="The team's rover reaching its arm over a marked circle on red ground, with team members watching behind it" loading="eager" fetchpriority="high" />
+    </div>
+    <Nav />
+    <div class="words wrap">
+      <h1>Mars Rover Team<br />IIT Bombay</h1>
+      <div>
+        <p>Students who have been building and driving our own rovers since 2012.</p>
+        <a class="btn" href="#agni">Drive the new rover</a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <Agni />
+    <section class="split wrap">
+      <div>
+        <h2>Results</h2>
+        <ul class="wins">{results.filter((r) => r.home).map((r) => <li><h3>{r.head}</h3><p>{r.event} {r.year}{r.remote && ", remote competition"}</p></li>)}</ul>
+        <a class="more" href={to('/results')}>All results since 2020</a>
+      </div>
+      <figure>
+        <Picture src={utah} formats={['webp']} widths={[600, 900, 1300]} sizes="(min-width: 56rem) 38vw, 92vw" quality={52} alt="A team member kneeling beside the rover and its raised arm in a pale desert under a deep blue sky" />
+        <figcaption>Utah, June 2024</figcaption>
+      </figure>
+    </section>
+    <section class="crew">
+      <Picture src={team} formats={['webp']} widths={[900, 1440, 2000]} sizes="100vw" quality={52} alt="Eight team members standing in a row behind their rover" />
+      <div class="wrap"><h2>Team</h2><div><p>IIT Bombay students, split into mechanical, electrical, software and media groups.</p><a class="more" href={to('/team')}>Meet the team</a></div></div>
+    </section>
+    <section class="backers">
+      <div class="wrap"><h2>Sponsors</h2><Logos /><a class="more" href={to('/sponsors')}>Sponsor the team</a></div>
+    </section>
+  </main>
+</Base>

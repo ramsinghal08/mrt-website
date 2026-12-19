@@ -1,0 +1,25 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Lead from '../components/Lead.astro';
+import team from '../data/team.json';
+import group from '../assets/photos/field/img_3220.jpg';
+const files = import.meta.glob('../assets/photos/portraits/*.jpg', { eager: true, import: 'default' });
+const work = {
+  Mechanical: 'Builds the chassis, suspension, wheels, arm and the instrument that tests soil for signs of life.',
+  Electrical: 'Handles batteries, power boards, motor control and the radio link.',
+  Software: 'Writes the code that drives the rover, maps the ground and finds a path through it.',
+  'Media, design and marketing': 'Films the rover, runs outreach and works with sponsors.',
+};
+---
+<Base inner title="Team, Mars Rover Team, IIT Bombay" description="The students of the IIT Bombay Mars Rover Team.">
+  <Lead photo={group} title="Team" at="under" focus="50% 22%" phone="50% 60%" alt="Eight team members standing in a row behind their rover"><p>The {team.season} team</p></Lead>
+  <main id="main">
+    {team.groups.map((g) => (
+      <section class="people wrap">
+        <div><h2>{g.name}</h2>{work[g.name] && <p>{work[g.name]}</p>}</div>
+        <ul>{g.people.map((p) => <li><Image src={files[`../assets/photos/portraits/${p.photo}.jpg`]} alt="" width={440} quality={72} />{p.linkedin ? <a href={p.linkedin} aria-label={`${p.name} on LinkedIn`}>{p.name}</a> : <strong>{p.name}</strong>}{p.role && <span>{p.role}</span>}</li>)}</ul>
+      </section>
+    ))}
+  </main>
+</Base>

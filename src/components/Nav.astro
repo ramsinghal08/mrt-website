@@ -1,0 +1,11 @@
+---
+import { to } from '../lib/to.js';
+import { Image } from 'astro:assets';
+import logo from '../assets/logos/mrtLogo.png';
+const here = Astro.url.pathname.replace(/\/$/, '');
+const links = [['/rovers', 'Rovers'], ['/results', 'Results'], ['/team', 'Team'], ['/sponsors', 'Sponsors'], ['/contact', 'Contact']];
+---
+<nav class="nav wrap" aria-label="Main">
+  <a href={to('/')} aria-label="Mars Rover Team, home"><Image src={logo} alt="" width={184} /></a>
+  <ul>{links.map(([href, name]) => <li><a href={to(href)} aria-current={here === to(href) ? 'page' : undefined}>{name}</a></li>)}</ul>
+</nav>

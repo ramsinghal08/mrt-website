@@ -1,0 +1,9 @@
+[
+  { "name": "IIT Bombay", "logo": "IIT_BOMBAY.png", "url": "https://www.iitb.ac.in" },
+  { "name": "Ansys", "logo": "Ansys.png", "url": "https://www.ansys.com" },
+  { "name": "SolidWorks", "logo": "Solidworks.png", "url": "https://www.solidworks.com" },
+  { "name": "Ruckus", "logo": "Ruckus.png", "url": "https://www.ruckusnetworks.com" },
+  { "name": "SBG Systems", "logo": "SBG_Systems.png", "url": "https://www.sbg-systems.com" },
+  { "name": "ServoCity", "logo": "servocity.png", "url": "https://www.servocity.com" },
+  { "name": "Robu.in", "logo": "Robu.in.png", "url": "https://robu.in" }
+]

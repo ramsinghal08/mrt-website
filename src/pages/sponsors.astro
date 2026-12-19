@@ -1,0 +1,26 @@
+---
+import { Picture } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Lead from '../components/Lead.astro';
+import Logos from '../components/Logos.astro';
+import work from '../assets/photos/field/dscn9715.jpg';
+import arm from '../assets/photos/field/roverarmcloseup.jpg';
+---
+<Base inner title="Sponsors, Mars Rover Team, IIT Bombay" description="Companies that support the IIT Bombay Mars Rover Team, and how to join them.">
+  <Lead photo={arm} title="Sponsors" tone="light" at="high" focus="50% 40%" phone="60% 40%" alt="The rover's yellow arm raised against dark trees"><p>We design and build a rover as students, then take it to contests in India, Europe and the United States.</p><a class="btn" href="mailto:iitbmartian@gmail.com?subject=Sponsoring%20the%20Mars%20Rover%20Team">Email us about sponsoring</a></Lead>
+  <main id="main">
+    <section class="backers"><div class="wrap"><h2>Our sponsors</h2><Logos /></div></section>
+    <section class="help">
+      <Picture src={work} formats={['webp']} widths={[900, 1440]} sizes="(min-width: 56rem) 50vw, 100vw" quality={52} alt="Three team members bent over the rover, working on its wiring" />
+      <div class="rows">
+      <h2>Ways to help</h2>
+      <dl>
+        <div><dt>Parts</dt><dd>Motors, bearings, sensors, radios, batteries and circuit boards go straight onto the rover.</dd></div>
+        <div><dt>Machining</dt><dd>The chassis, suspension and arm are mostly cut and milled aluminium, and the wheels are 3D printed.</dd></div>
+        <div><dt>Software</dt><dd>We need licences for mechanical design, simulation and circuit layout.</dd></div>
+        <div><dt>Travel</dt><dd>Getting a rover and its crew to Utah or Poland needs flights, freight and visas.</dd></div>
+      </dl>
+      </div>
+    </section>
+  </main>
+</Base>

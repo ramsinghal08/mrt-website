@@ -1,0 +1,234 @@
+{
+ "season": "2025-26",
+ "groups": [
+  {
+   "name": "Team leads",
+   "people": [
+    {
+     "name": "Anushka Verma",
+     "role": "",
+     "photo": "anushka-verma",
+     "linkedin": "https://www.linkedin.com/in/anushka-verma-534084217"
+    },
+    {
+     "name": "Arin Weling",
+     "role": "",
+     "photo": "arin-weling",
+     "linkedin": "https://www.linkedin.com/in/arin-weling-584a39252"
+    },
+    {
+     "name": "Arkapravo Patra",
+     "role": "",
+     "photo": "arkapravo-patra",
+     "linkedin": "https://www.linkedin.com/in/arkapravo-patra-2a7819266"
+    },
+    {
+     "name": "Tarshit Sehgal",
+     "role": "",
+     "photo": "tarshit-sehgal",
+     "linkedin": "http://www.linkedin.com/in/tarshit-sehgal-a37665253"
+    }
+   ]
+  },
+  {
+   "name": "Mechanical",
+   "people": [
+    {
+     "name": "Bhuvan Prasad",
+     "role": "Lead, arm and life detection",
+     "photo": "bhuvan-prasad",
+     "linkedin": "https://www.linkedin.com/in/bhuvan-k-prasad-62124b297"
+    },
+    {
+     "name": "Atharv Maheshwari",
+     "role": "Lead, arm and life detection",
+     "photo": "atharvmaheshwari",
+     "linkedin": "https://www.linkedin.com/in/atharv-maheshwari/"
+    },
+    {
+     "name": "Ajitesh Joshi",
+     "role": "Lead, mobility",
+     "photo": "ajitesh-joshi",
+     "linkedin": "https://www.linkedin.com/in/ajitesh-joshi-b9b351308"
+    },
+    {
+     "name": "Anvit Khade",
+     "role": "Senior design engineer, arm and life detection",
+     "photo": "anvit-khade"
+    },
+    {
+     "name": "Dev Suthar",
+     "role": "Senior design engineer, mobility",
+     "photo": "dev-suthar"
+    },
+    {
+     "name": "Param Aghera",
+     "role": "Senior design engineer, mobility",
+     "photo": "param-aghera"
+    },
+    {
+     "name": "Rudra Khandelwal",
+     "role": "Junior design engineer, arm and life detection",
+     "photo": "rudra-khandelwal"
+    },
+    {
+     "name": "Vidit Bohra",
+     "role": "Junior design engineer, arm and life detection",
+     "photo": "vidit-bohra"
+    },
+    {
+     "name": "Ayush Mohapatra",
+     "role": "Junior design engineer, mobility",
+     "photo": "ayush-mohapatra"
+    },
+    {
+     "name": "Jay Mistry",
+     "role": "Junior design engineer, mobility",
+     "photo": "jay-mistry"
+    },
+    {
+     "name": "Shashwat Gupta",
+     "role": "Junior design engineer, mobility",
+     "photo": "shashwat-gupta"
+    },
+    {
+     "name": "Tanish Kharbanda",
+     "role": "Junior design engineer, mobility",
+     "photo": "tanish-kharbanda"
+    }
+   ]
+  },
+  {
+   "name": "Electrical",
+   "people": [
+    {
+     "name": "Arjoe Basak",
+     "role": "Lead",
+     "photo": "arjoe-basak",
+     "linkedin": "https://www.linkedin.com/in/arjoe-basak-a49256285"
+    },
+    {
+     "name": "Sudhindra Sahoo",
+     "role": "Senior design engineer",
+     "photo": "sudhindra-sahoo"
+    },
+    {
+     "name": "Veeresh S K",
+     "role": "Senior design engineer",
+     "photo": "veeresh-s-k"
+    },
+    {
+     "name": "Harshit Somani",
+     "role": "Junior design engineer",
+     "photo": "harshit-somani"
+    },
+    {
+     "name": "Radhika Agarwal",
+     "role": "Junior design engineer",
+     "photo": "radhika-agarwal"
+    },
+    {
+     "name": "Shawn Thomas Koshy",
+     "role": "Junior design engineer",
+     "photo": "shawn-thomas-koshy"
+    },
+    {
+     "name": "Shridhar Patil",
+     "role": "Junior design engineer",
+     "photo": "shridhar-patil"
+    },
+    {
+     "name": "Siddhant Kaul",
+     "role": "Junior design engineer",
+     "photo": "siddhant-kaul"
+    },
+    {
+     "name": "Tanmay Sinha",
+     "role": "Junior design engineer",
+     "photo": "tanmay-sinha"
+    },
+    {
+     "name": "Rudra Arya",
+     "role": "Junior design engineer",
+     "photo": "rudra"
+    }
+   ]
+  },
+  {
+   "name": "Software",
+   "people": [
+    {
+     "name": "Madhav Agrawal",
+     "role": "Lead",
+     "photo": "madhav-agrawal",
+     "linkedin": "https://www.linkedin.com/in/madhav48/"
+    },
+    {
+     "name": "Dheer Prasad",
+     "role": "Junior design engineer",
+     "photo": "dheer-prasad"
+    },
+    {
+     "name": "Gautam Mahale",
+     "role": "Junior design engineer",
+     "photo": "gautam-mahale"
+    },
+    {
+     "name": "Jiya Gada",
+     "role": "Junior design engineer",
+     "photo": "jiya-gada"
+    },
+    {
+     "name": "Rishabh Parwal",
+     "role": "Junior design engineer",
+     "photo": "rishabh-parwal"
+    },
+    {
+     "name": "Sairam Chari",
+     "role": "Junior design engineer",
+     "photo": "sairam-chari"
+    },
+    {
+     "name": "Tejas Kulkarni",
+     "role": "Junior design engineer",
+     "photo": "tejas-kulkarni"
+    }
+   ]
+  },
+  {
+   "name": "Media, design and marketing",
+   "people": [
+    {
+     "name": "Aditi Singh",
+     "role": "",
+     "photo": "aditi-singh"
+    },
+    {
+     "name": "Disha Gugale",
+     "role": "",
+     "photo": "disha-gugale"
+    },
+    {
+     "name": "Rohan Shukla",
+     "role": "",
+     "photo": "rohan-shukla"
+    },
+    {
+     "name": "Shreya Goyal",
+     "role": "",
+     "photo": "shreya-goyal"
+    },
+    {
+     "name": "Srishti Poddar",
+     "role": "",
+     "photo": "srishti-poddar"
+    },
+    {
+     "name": "Anshul Choudhary",
+     "role": "",
+     "photo": "anshul-choudhary"
+    }
+   ]
+  }
+ ]
+}

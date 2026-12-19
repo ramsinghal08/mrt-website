@@ -1,0 +1,25 @@
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; font-synthesis: none; scroll-behavior: smooth; }
+body { background: var(--color-paper); color: var(--color-ink); font: 400 var(--text-md)/1.5 var(--font-body); }
+h1, h2, h3, p, figure, dl, dd, ul { margin: 0; padding: 0; }
+h1, h2, h3 { text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
+p { text-wrap: pretty; }
+ul { list-style: none; }
+img, canvas { display: block; max-width: 100%; }
+img { height: auto; }
+a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: var(--space-md); top: -4rem; z-index: 10; padding: var(--space-sm) var(--space-md); background: var(--color-ink); color: var(--color-paper); }
+.skip:focus { transform: translateY(5rem); }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--space-lg); background: var(--color-ink); color: var(--color-on-ink); font: 600 var(--text-md)/1 var(--font-body); text-decoration: none; border: 0; border-radius: var(--radius); cursor: pointer; transition: background-color 120ms var(--ease-out), transform 120ms var(--ease-out); }
+.btn:hover { background: var(--color-ink-2); }
+.btn:active { transform: translateY(1px); }
+.pad { display: flex; gap: var(--space-xs); touch-action: none; }
+.pad button { width: 52px; height: 52px; display: grid; place-items: center; border: 0; border-radius: var(--radius); background: var(--color-ink); color: var(--color-on-ink); cursor: pointer; user-select: none; -webkit-user-select: none; touch-action: none; transition: background-color 120ms var(--ease-out); }
+.pad button:hover { background: var(--color-ink-2); }
+.pad button:active { background: var(--color-press); color: var(--color-ink); }
+.pad svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: square; }
+.stage:not([data-ready]) .pad { visibility: hidden; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .pad button { transition: none; } .btn:active { transform: none; } }

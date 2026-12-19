@@ -1,0 +1,19 @@
+---
+import { to } from '../lib/to.js';
+import Base from '../layouts/Base.astro';
+import Lead from '../components/Lead.astro';
+import lead from '../assets/photos/field/img_3240.jpg';
+---
+<Base inner title="Contact, Mars Rover Team, IIT Bombay" description="How to reach the IIT Bombay Mars Rover Team.">
+  <Lead photo={lead} title="Contact" bar focus="50% 55%" phone="50% 50%" alt="The rover on a desert plain in Utah, beside the circular tracks it has left"><a class="mail" href="mailto:iitbmartian@gmail.com">iitbmartian@<wbr />gmail.com</a></Lead>
+  <main id="main" class="wrap">
+    <section class="rows">
+      <dl>
+        <div><dt>Sponsors</dt><dd>Tell us what your company makes and we will reply with where it fits. <br /><a class="more" href={to('/sponsors')}>Ways to help</a></dd></div>
+        <div><dt>Other rover teams</dt><dd>We publish our rover software on GitHub. <br /><a class="more" href="https://github.com/iitbmartian">Code on GitHub</a></dd></div>
+        <div><dt>IIT Bombay students</dt><dd>Write to us if you want to join. We post openings and rover news on Instagram. <br /><a class="more" href="https://www.instagram.com/iitb.marsroverteam">Instagram</a></dd></div>
+        <div><dt>Visit</dt><dd>MRT Lab, Aerospace Department basement, IIT Bombay, Powai, Mumbai 400076 <br /><a class="more" href="https://www.google.com/maps/search/?api=1&query=Department+of+Aerospace+Engineering+IIT+Bombay">Open in Google Maps</a></dd></div>
+      </dl>
+    </section>
+  </main>
+</Base>

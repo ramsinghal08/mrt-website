@@ -1,0 +1,14 @@
+---
+const { turns = true } = Astro.props;
+const keys = [
+  turns && ['left', 'Steer left', 'M14 5 7 12l7 7'],
+  ['back', 'Drive backward', turns ? 'M5 9l7 7 7-7' : 'M14 5 7 12l7 7'],
+  ['forward', 'Drive forward', turns ? 'M5 15l7-7 7 7' : 'M10 5l7 7-7 7'],
+  turns && ['right', 'Steer right', 'M10 5l7 7-7 7'],
+].filter(Boolean);
+---
+<div class="pad">
+  {keys.map(([k, label, d]) => (
+    <button type="button" data-drive={k} aria-label={label}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={d} /></svg></button>
+  ))}
+</div>

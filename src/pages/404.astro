@@ -1,0 +1,9 @@
+---
+import { to } from '../lib/to.js';
+import Base from '../layouts/Base.astro';
+import Nav from '../components/Nav.astro';
+---
+<Base inner title="Page not found, Mars Rover Team, IIT Bombay" description="This page does not exist.">
+  <header><Nav /></header>
+  <main id="main"><div class="wrap top"><h1>Page not found</h1><p>The address may have changed with the new site. Use the links above, or <a href={to('/')}>go to the home page</a>.</p></div></main>
+</Base>

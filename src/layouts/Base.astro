@@ -1,0 +1,25 @@
+---
+import { to } from '../lib/to.js';
+import '@fontsource-variable/anek-latin/standard.css';
+import '../styles/site.css';
+import '../styles/base.css';
+import Foot from '../components/Foot.astro';
+const { title, description, inner } = Astro.props;
+---
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#d0763f" />
+    <link rel="icon" href={to('/favicon.png')} />
+    <meta name="robots" content="noindex" />
+  </head>
+  <body class:list={[{ inner }]}>
+    <a class="skip" href="#main">Skip to content</a>
+    <slot />
+    <Foot />
+  </body>
+</html>

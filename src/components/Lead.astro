@@ -1,0 +1,11 @@
+---
+// Full-width photo that opens an inner page. tone: colour of the words. at: where they stand.
+import { Picture } from 'astro:assets';
+import Nav from './Nav.astro';
+const { photo, alt, title, tone = 'dark', at = 'low', bar = false, focus = '50% 50%', phone = focus } = Astro.props;
+---
+<header class:list={['lead', tone, at, { bar }]} style={`--focus:${focus};--focus-phone:${phone}`}>
+  <div class="shot"><Picture src={photo} formats={['webp']} widths={[900, 1440, 2000]} sizes="max(100vw, 120svh)" quality={54} alt={alt} loading="eager" fetchpriority="high" /></div>
+  <Nav />
+  <div class="words wrap"><h1>{title}</h1><div><slot /></div></div>
+</header>

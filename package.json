@@ -1,0 +1,17 @@
+{
+  "name": "mrt-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/anek-latin": "^5.3.1",
+    "astro": "^7.4.1"
+  },
+  "devDependencies": {
+    "three": "^0.187.0"
+  }
+}
